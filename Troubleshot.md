@@ -1,12 +1,12 @@
 Welcome to the test-assessment wiki!
 
 
-## So, where the the `package.json` files ?
+## Where the the `package.json` files ?
 
 Please read more here : [https://nx.dev/reference/project-configuration](https://nx.dev/reference/project-configuration)
 
 
-## So, how can I start the frontend? 
+## How can I start the frontend? 
 
 Please read : [https://github.com/xponvn/test-assessment#run-next-application-with-nx](https://github.com/xponvn/test-assessment#run-next-application-with-nx)
 
