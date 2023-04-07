@@ -3,7 +3,9 @@ Welcome to the test-assessment wiki!
 
 ## Where the the `package.json` files ?
 
-Please read more here : [https://nx.dev/reference/project-configuration](https://nx.dev/reference/project-configuration)
+Nx encourages a single-version policy and has a single package.json.
+
+But if you want the separate package.json file in your components/packages, please read more here : [https://nx.dev/reference/project-configuration](https://nx.dev/reference/project-configuration)
 
 
 ## How can I start the frontend? 
@@ -12,6 +14,4 @@ Please read : [https://github.com/xponvn/test-assessment#run-next-application-wi
 
 ## Okay fine, then how can I start the cms? 
 
-First of all, you need to have docker up and running, Please read it here: [Start related services](https://github.com/xponvn/test-assessment#run-with-docker)
-
-After that, you can run & start with nx: `nx serve cms`
+Please read: [https://github.com/xponvn/test-assessment#start-the-cms](https://github.com/xponvn/test-assessment#start-the-cms)
